@@ -8,6 +8,7 @@ Our vision is to empower individuals worldwide with seamless and secure communic
 
 ## Tools
 
+## Deliverables
 
 ## Iteration 0
 
