@@ -32,6 +32,6 @@ As a user, I should be able to manage my contact list<br/>
 - Create a manage contact form\
 
 Advertisement: https://youtu.be/s-uowohegVY<br>
-EERD: <br>
+EERD: https://github.com/magedassaduwg/projectII/blob/main/TeaLeaves_ERD_G2.pdf<br>
 Mockups: <br>
 Backlog: <br>
