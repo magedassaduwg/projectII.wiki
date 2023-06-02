@@ -7,6 +7,9 @@ The Messenger App, TeaLeaves is a communication platform designed to connect ind
 Our vision is to empower individuals worldwide with seamless and secure communication through the Messenger App, enabling them to connect, collaborate, and share experiences effortlessly.
 
 ## Tools
+C# using Visual Studio
+SQL Server Database
+RabbitMQ using MassTransit
 
 ## Deliverables
 
