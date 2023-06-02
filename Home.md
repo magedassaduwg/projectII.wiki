@@ -9,7 +9,7 @@ Our vision is to empower individuals worldwide with seamless and secure communic
 ## Tools
 C# using Visual Studio\
 SQL Server Database\
-RabbitMQ using MassTransit\
+RabbitMQ using MassTransit
 
 ## Deliverables
 
