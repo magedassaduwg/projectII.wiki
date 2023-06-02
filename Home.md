@@ -23,6 +23,7 @@ As a user, I should be able to see if a message has been read<br/>
 As a user, I should be able to manage my contact list<br/>
 
 ## Iteration 0
+Scope of the next iteration: Create a basic framework for registration, login, managing contacts.
 
 ## Iteration 1
 - Create RabbitMQ instance in cloud
