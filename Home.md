@@ -11,6 +11,6 @@ Our vision is to empower individuals worldwide with seamless and secure communic
 
 ## Iteration 0
 
-EERD: 
-Mockups: 
-Backlog: 
+EERD: <br>
+Mockups: <br>
+Backlog: <br>
