@@ -13,26 +13,17 @@ RabbitMQ using MassTransit
 
 ## Deliverables
 
-## User Stories
-As a user, I should be able to register for an account<br/>
-As a user, I should be able to log in<br/>
-As a user, I should be able to update my account info<br/>
-As a user, I should be able to add contacts <br/>
-As a user, I should be able to send messages to a contact<br/>
-As a user, I should be able to see if a message has been read<br/>
-As a user, I should be able to manage my contact list<br/>
-
 ## Iteration 0
-Scope of the next iteration: Create a basic framework for registration, login, managing contacts.
+Scope of the next iteration: Create a basic framework for registration, login, and managing contacts.
 
 ## Iteration 1
-- Create RabbitMQ instance in cloud
-- Initialize RabbitMQ connection in application
+- Create a RabbitMQ instance in the cloud
+- Initialize RabbitMQ connection in the application
 - Create a login form
 - Create a registration form
 - Create a manage contact form
 
 Advertisement: https://youtu.be/s-uowohegVY<br>
 EERD: https://github.com/magedassaduwg/projectII/blob/main/TeaLeaves_ERD_G2.pdf<br>
-Mockups: <br>
+Mockups: https://github.com/magedassaduwg/projectII/blob/main/Mockups_G2.pdf<br>
 Backlog: https://github.com/magedassaduwg/projectII/blob/main/TeaLeaves_Backlog.pdf<br>
