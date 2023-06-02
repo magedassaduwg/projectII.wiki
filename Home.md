@@ -12,6 +12,7 @@ Our vision is to empower individuals worldwide with seamless and secure communic
 
 ## Iteration 0
 
+Advertisement: <br>
 EERD: <br>
 Mockups: <br>
 Backlog: <br>
