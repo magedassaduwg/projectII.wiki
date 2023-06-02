@@ -25,11 +25,11 @@ As a user, I should be able to manage my contact list<br/>
 ## Iteration 0
 
 ## Iteration 1
-- Create RabbitMQ instance in cloud\
-- Initialize RabbitMQ connection in application\
-- Create a login form\
-- Create a registration form\
-- Create a manage contact form\
+- Create RabbitMQ instance in cloud
+- Initialize RabbitMQ connection in application
+- Create a login form
+- Create a registration form
+- Create a manage contact form
 
 Advertisement: https://youtu.be/s-uowohegVY<br>
 EERD: https://github.com/magedassaduwg/projectII/blob/main/TeaLeaves_ERD_G2.pdf<br>
