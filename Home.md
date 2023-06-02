@@ -7,11 +7,20 @@ The Messenger App, TeaLeaves is a communication platform designed to connect ind
 Our vision is to empower individuals worldwide with seamless and secure communication through the Messenger App, enabling them to connect, collaborate, and share experiences effortlessly.
 
 ## Tools
-C# using Visual Studio
-SQL Server Database
-RabbitMQ using MassTransit
+C# using Visual Studio\
+SQL Server Database\
+RabbitMQ using MassTransit\
 
 ## Deliverables
+
+## User Stories
+As a user, I should be able to register for an account<br/>
+As a user, I should be able to log in<br/>
+As a user, I should be able to update my account info<br/>
+As a user, I should be able to add contacts <br/>
+As a user, I should be able to send messages to a contact<br/>
+As a user, I should be able to see if a message has been read<br/>
+As a user, I should be able to manage my contact list<br/>
 
 ## Iteration 0
 
