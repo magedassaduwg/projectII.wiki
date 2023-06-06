@@ -18,6 +18,7 @@ SQL Server Database\
 RabbitMQ using MassTransit
 
 ## Platform
+Windows
 
 ## Deliverables
 
@@ -25,7 +26,7 @@ RabbitMQ using MassTransit
 Scope of the next iteration: Create a basic framework for registration, login, and managing contacts.
 
 ## Iteration 1
-- Create a RabbitMQ instance in the cloud
+- Create a RabbitMQ instance in the CloudAMQP cloud
 - Initialize RabbitMQ connection in the application
 - Create a login form
 - Create a registration form
