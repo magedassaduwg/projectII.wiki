@@ -17,6 +17,8 @@ C# using Visual Studio\
 SQL Server Database\
 RabbitMQ using MassTransit
 
+## Platform
+
 ## Deliverables
 
 ## Iteration 0
