@@ -35,4 +35,4 @@ Scope of the next iteration: Create a basic framework for registration, login, a
 Advertisement: https://youtu.be/s-uowohegVY<br>
 EERD: https://github.com/magedassaduwg/projectII/blob/main/TeaLeaves_ERD_G2.pdf<br>
 Mockups: https://github.com/magedassaduwg/projectII/blob/main/Mockups_G2.pdf<br>
-Backlog: https://github.com/magedassaduwg/projectII/blob/main/TeaLeaves_Backlog.pdf<br>
+Backlog: https://github.com/magedassaduwg/projectII/blob/main/group2Project2Backlogs.pdf<br>
