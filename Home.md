@@ -23,7 +23,7 @@ Windows
 ## Deliverables
 
 ## Iteration 0
-Scope of the next iteration: Create a basic framework for registration, login, and managing contacts.
+Scope of the next iteration: Create a basic framework for registration, login, and managing contacts, and messaging contacts.
 
 ## Iteration 1
 - Create a RabbitMQ instance in the CloudAMQP cloud
