@@ -31,6 +31,9 @@ Scope of the next iteration: Create a basic framework for registration, login, a
 - Create a login form
 - Create a registration form
 - Create a manage contact form
+- Create event Add/Edit form
+- Create view event invites form
+- Create user profile page
 
 Advertisement: https://youtu.be/iIqCLdvdLes<br>
 EERD: https://github.com/magedassaduwg/projectII/blob/main/TeaLeaves_ERD_G2.pdf<br>
