@@ -28,12 +28,15 @@ Scope of the next iteration: Create a basic framework for registration, login, a
 ## Iteration 1
 - Create a RabbitMQ instance in the CloudAMQP cloud
 - Initialize RabbitMQ connection in the application
+- Create project solution structure and empty templates
 - Create a login form
 - Create a registration form
 - Create a manage contact form
 - Create event Add/Edit form
 - Create view event invites form
 - Create user profile page
+- Create message form
+- Create consumer for logged in user to receive messages
 
 Advertisement: https://youtu.be/iIqCLdvdLes<br>
 EERD: https://github.com/magedassaduwg/projectII/blob/main/TeaLeaves_ERD_G2.pdf<br>
