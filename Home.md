@@ -18,7 +18,7 @@ SQL Server Database\
 RabbitMQ using MassTransit
 
 ## Platform
-Windows
+Windows Desktop
 
 ## Deliverables
 
