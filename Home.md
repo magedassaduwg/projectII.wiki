@@ -37,6 +37,7 @@ Scope of the next iteration: Create a basic framework for registration, login, a
 - Create user profile page
 - Create message form
 - Create consumer for logged in user to receive messages
+- Create UI effect when an incoming message is unread
 
 Advertisement: https://youtu.be/iIqCLdvdLes<br>
 EERD: https://github.com/magedassaduwg/projectII/blob/main/TeaLeaves_ERD_G2.pdf<br>
