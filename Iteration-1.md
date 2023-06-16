@@ -26,3 +26,5 @@ We used an MSTest project to create unit tests.
 Enhance the usability of the existing features, add more capabilities for event management, and expand messaging features.
 
 ## Initial Issues - Iteration 2
+-filter which event invites are displayed by date
+-create a list of responsibilities event attendees can sign up for
