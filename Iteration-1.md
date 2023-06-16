@@ -23,5 +23,6 @@ We used an MSTest project to create unit tests.
 ## Executable File
 
 ## Scope Statement - Iteration 2
+Enhance the usability of the existing features, add more capabilities for event management, and expand messaging features.
 
 ## Initial Issues - Iteration 2
