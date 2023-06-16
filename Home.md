@@ -39,7 +39,7 @@ Scope of the next iteration: Create a basic framework for registration, login, a
 - Create consumer for logged in user to receive messages
 - Create UI effect when an incoming message is unread
 
-##Login Details: 
+## Login Details: 
 ('John', 'Doe', 'johndoe', 'password123', 'johndoe@example.com'),
 ('Jane', 'Smith', 'janesmith', 'abc123', 'janesmith@example.com'),
 ('Michael', 'Johnson', 'michaelj', 'mike456', 'michaelj@example.com'),
