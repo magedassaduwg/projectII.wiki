@@ -1,4 +1,5 @@
 ## Goals
+Develop a feature-rich messenger application with RabbitMQ integration, allowing real-time communication, contact management, event organization, and a visually appealing interface.
 
 ## Completed Items
 - Create a RabbitMQ instance in the CloudAMQP cloud
