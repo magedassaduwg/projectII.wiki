@@ -39,16 +39,17 @@ Scope of the next iteration: Create a basic framework for registration, login, a
 - Create consumer for logged in user to receive messages
 - Create UI effect when an incoming message is unread
 
-##Login Details: ('John', 'Doe', 'johndoe', 'password123', 'johndoe@example.com'),
-                 ('Jane', 'Smith', 'janesmith', 'abc123', 'janesmith@example.com'),
-                 ('Michael', 'Johnson', 'michaelj', 'mike456', 'michaelj@example.com'),
-                 ('Sarah', 'Davis', 'sarahdavis', 'pass987', 'sarahdavis@example.com'),
-                 ('David', 'Brown', 'davidbrown', 'qwerty', 'davidbrown@example.com'),
-                 ('Emily', 'Wilson', 'emilyw', 'ilovecats', 'emilyw@example.com'),
-                 ('Daniel', 'Anderson', 'danieland', 'pa$$w0rd', 'danieland@example.com'),
-                 ('Olivia', 'Taylor', 'oliviat', 'sunshine', 'oliviat@example.com'),
-                 ('James', 'Martinez', 'jamesm', 'welcome1', 'jamesm@example.com'),
-                 ('Sophia', 'Harris', 'sophiah', 'p@$$w0rd', 'sophiah@example.com');
+##Login Details: 
+('John', 'Doe', 'johndoe', 'password123', 'johndoe@example.com'),
+('Jane', 'Smith', 'janesmith', 'abc123', 'janesmith@example.com'),
+('Michael', 'Johnson', 'michaelj', 'mike456', 'michaelj@example.com'),
+('Sarah', 'Davis', 'sarahdavis', 'pass987', 'sarahdavis@example.com'),
+('David', 'Brown', 'davidbrown', 'qwerty', 'davidbrown@example.com'),
+('Emily', 'Wilson', 'emilyw', 'ilovecats', 'emilyw@example.com'),
+('Daniel', 'Anderson', 'danieland', 'pa$$w0rd', 'danieland@example.com'),
+('Olivia', 'Taylor', 'oliviat', 'sunshine', 'oliviat@example.com'),
+('James', 'Martinez', 'jamesm', 'welcome1', 'jamesm@example.com'),
+('Sophia', 'Harris', 'sophiah', 'p@$$w0rd', 'sophiah@example.com');
 
 Advertisement: https://youtu.be/iIqCLdvdLes<br>
 EERD: https://github.com/magedassaduwg/projectII/blob/main/TeaLeaves_ERD_G2.pdf<br>
