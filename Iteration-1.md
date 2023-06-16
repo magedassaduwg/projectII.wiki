@@ -1,6 +1,18 @@
 ## Goals
 
 ## Completed Items
+- Create a RabbitMQ instance in the CloudAMQP cloud
+- Initialize RabbitMQ connection in the application
+- Create project solution structure and empty templates
+- Create a login form
+- Create a registration form
+- Create a manage contact form
+- Create event Add/Edit form
+- Create view event invites form
+- Create user profile page
+- Create message form
+- Create consumer for logged in user to receive messages
+- Create UI effect when an incoming message is unread
 
 ## Test Report
 We tested the methods in the controllers, in order to ensure that both the controller methods, as well as their associated DAL methods worked according to expectations.
