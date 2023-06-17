@@ -30,3 +30,7 @@ Enhance the usability of the existing features, add more capabilities for event 
 ## Initial Issues - Iteration 2
 - filter which event invites are displayed by date
 - create a list of responsibilities event attendees can sign up for
+- fix contacts list to sort by date received
+- Add Group messages feature
+- Add images to messages feature
+- Investigate why sometimes the message layout would look odd
