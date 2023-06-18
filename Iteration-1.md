@@ -33,6 +33,7 @@ Enhance the usability of the existing features, add more capabilities for event 
 - dictate event category
 - filter by event category
 - create a list of responsibilities event attendees can sign up for
+- accept responsibilities from a list for events which a user accepted an invite to
 - fix contacts list to sort by date received
 - Add Group messages feature
 - Add images to messages feature
