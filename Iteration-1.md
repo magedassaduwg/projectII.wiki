@@ -28,7 +28,10 @@ https://github.com/magedassaduwg/projectII/blob/main/TeaLeaves_Group2_Iteration1
 Enhance the usability of the existing features, add more capabilities for event management, and expand messaging features.
 
 ## Initial Issues - Iteration 2
+- remember me checkbox on login form
 - filter which event invites are displayed by date
+- dictate event category
+- filter by event category
 - create a list of responsibilities event attendees can sign up for
 - fix contacts list to sort by date received
 - Add Group messages feature
