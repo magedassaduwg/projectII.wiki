@@ -35,4 +35,4 @@ Enhance the usability of the existing features, add more capabilities for event 
 - Add images to messages feature
 - Investigate why sometimes the message layout would look odd
 - see statistics on how many people accept invites to events
-
+- expanding use of user profile picture
