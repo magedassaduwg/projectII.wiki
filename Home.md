@@ -20,8 +20,6 @@ RabbitMQ using MassTransit
 ## Platform
 Windows Desktop
 
-## Deliverables
-
 ## Iteration 0
 Scope of the next iteration: Create a basic framework for registration, login, and managing contacts, and messaging contacts.
 
