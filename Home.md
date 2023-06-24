@@ -1,4 +1,4 @@
-# Welcome to the CS6232-TeaLeaves Messenger App wiki!
+# Welcome to the CS6920-TeaLeaves Messenger App wiki!
 
 ## Product Overview
 Our Messenger App TeaLeaves is a communication platform designed to connect individuals through event planning, seamless messaging and multimedia sharing. With a user-friendly interface and robust features, it offers real-time conversations, group messaging as well as the ability to share photos and documents. In addition, one can create detailed events and invite other users to these events. Privacy and security are prioritized for secure authentication. The Messenger App aims to provide a comprehensive communication experience, catering to the needs of users who value efficiency, convenience, and privacy in their conversations.
