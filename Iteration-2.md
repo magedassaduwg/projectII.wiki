@@ -2,7 +2,18 @@
 
 
 ## Completed Items
-
+- remember me checkbox on login form
+- filter which event invites are displayed by date
+- dictate event category
+- filter by event category
+- create a list of responsibilities event attendees can sign up for
+- accept responsibilities from a list for events which a user accepted an invite to
+- fix contacts list to sort by date received
+- Add Group messages feature
+- Add images to messages feature
+- Investigate why sometimes the message layout would look odd
+- see statistics on how many people accept invites to events
+- expanding use of user profile picture
 
 ## Test Report
 We tested the methods in the controllers, in order to ensure that both the controller methods, as well as their associated DAL methods worked according to expectations.
