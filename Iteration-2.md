@@ -37,6 +37,11 @@ https://github.com/magedassaduwg/projectII/blob/main/Group2Iteration2.zip
 
 ## Scope Statement - Iteration 3
 - move event invites for passed events to new dataGridView
+- Save message TimeStamp in UTC
+- Desktop notification
+- Receive message notification
+- Forward message
+- Search message
 
 ## Initial Issues - Iteration 3
 
