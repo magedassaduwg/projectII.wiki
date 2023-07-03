@@ -21,6 +21,8 @@ The classes that were tested are as follows:
 - ContactsController
 - EventController
 - EventResponseController
+- EventResponsibilityController
+- GroupMemberController
 - MessageController
 - RabbitBusController
 - UsersController
