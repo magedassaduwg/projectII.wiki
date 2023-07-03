@@ -30,8 +30,6 @@ The classes that were tested are as follows:
 We used an MSTest project to create unit tests.
 
 
-We used an MSTest project to create unit tests.
-
 
 ## Executable File
 
