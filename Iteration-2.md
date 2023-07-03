@@ -43,7 +43,9 @@ Add new features to increase ease of usability, add more capabilities to the use
 - add a featured event to profile
 - create survey
 - invite contacts to survey
+- view surveys invited to
 - vote on invited survey
+- view survey result
 - create friends list on user profile
 - allow the creation of new contacts via user profile friends list
 - block other users
