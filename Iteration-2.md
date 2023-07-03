@@ -36,12 +36,19 @@ https://github.com/magedassaduwg/projectII/blob/main/Group2Iteration2.zip
 
 
 ## Scope Statement - Iteration 3
+
+
+## Initial Issues - Iteration 3
 - move event invites for passed events to new dataGridView
+- add a featured event to profile
+- create survey
+- invite contacts to survey
+- vote on invited survey
+- create friends list on user profile
+- allow the creation of new contacts via user profile friends list
+- block other users
 - Save message TimeStamp in UTC
 - Desktop notification
 - Receive message notification
 - Forward message
 - Search message
-
-## Initial Issues - Iteration 3
-
