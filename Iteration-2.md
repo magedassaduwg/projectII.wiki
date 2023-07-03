@@ -36,7 +36,7 @@ https://github.com/magedassaduwg/projectII/blob/main/Group2Iteration2.zip
 
 
 ## Scope Statement - Iteration 3
-
+- move event invites for passed events to new dataGridView
 
 ## Initial Issues - Iteration 3
 
