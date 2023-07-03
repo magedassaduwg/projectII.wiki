@@ -36,7 +36,7 @@ https://github.com/magedassaduwg/projectII/blob/main/Group2Iteration2.zip
 
 
 ## Scope Statement - Iteration 3
-
+Add new features to increase ease of usability, add more capabilities to the user profile, create a survey system for gathering information from contacts.
 
 ## Initial Issues - Iteration 3
 - move event invites for passed events to new dataGridView
