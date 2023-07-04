@@ -10,7 +10,6 @@ Develop a feature-rich messenger application with RabbitMQ integration, allowing
 - accept responsibilities from a list for events which a user accepted an invite to
 - fix contacts list to sort by date received
 - Add Group messages feature
-- Add images to messages feature
 - Investigate why sometimes the message layout would look odd
 - see statistics on how many people accept invites to events
 - expanding use of user profile picture
@@ -54,3 +53,4 @@ Add new features to increase ease of usability, add more capabilities to the use
 - Receive message notification
 - Forward message
 - Search message
+- Add images to messages feature
