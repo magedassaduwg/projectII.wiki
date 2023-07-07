@@ -48,6 +48,11 @@ Scope of the next iteration: Create a basic framework for registration, login, a
 ('Olivia', 'Taylor', 'oliviat', 'sunshine', 'oliviat@example.com')<br>
 ('James', 'Martinez', 'jamesm', 'welcome1', 'jamesm@example.com')<br>
 ('Sophia', 'Harris', 'sophiah', 'p@$$w0rd', 'sophiah@example.com')<br>
+('John', 'Smith', 'jsmith', '123', 'jsmith@gmail.com')<br>
+('Adam', 'West', 'awest', '123', 'awest@example.com')<br>
+('Chad', 'Flanigan', 'cflanig', '123', 'cflanig@email.com')<br>
+('Michael', 'Solomans', 'msolomon', 'password123', 'solomonmike@gmail.com')<br>
+('Maged', 'Solomans', 'msolomon', 'password123', 'solomonmike@gmail.com')<br>
 
 Advertisement: https://youtu.be/iIqCLdvdLes<br>
 EERD: https://github.com/magedassaduwg/projectII/blob/main/TeaLeaves_ERD_G2.pdf<br>
