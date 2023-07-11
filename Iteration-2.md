@@ -41,6 +41,8 @@ Add new features to increase ease of usability, add more capabilities to the use
 - move event invites for passed events to new dataGridView
 - add a featured event to profile
 - create survey
+- add minimium two option for the survey
+- view/ edit the Survey and delete the survey
 - invite contacts to survey
 - view surveys invited to
 - vote on invited survey
