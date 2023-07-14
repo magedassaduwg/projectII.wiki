@@ -24,6 +24,10 @@ The classes that were tested are as follows:
 - GroupMemberController
 - MessageController
 - RabbitBusController
+- SurveyController
+- SurveyInviteController
+- SurveyOptionController
+- SurveyVoteController
 - UsersController
 
 We used an MSTest project to create unit tests.
