@@ -24,6 +24,7 @@ Develop a feature-rich messenger application with RabbitMQ integration, allowing
 ## Test Report
 We tested the methods in the controllers, in order to ensure that both the controller methods, as well as their associated DAL methods worked according to expectations.
 The classes that were tested are as follows:
+- BlockedController
 - ContactsController
 - EventController
 - EventResponseController
