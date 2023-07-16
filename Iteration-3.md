@@ -42,7 +42,7 @@ We used an MSTest project to create unit tests.
 
 
 ## Executable File
-https://github.com/magedassaduwg/projectII/blob/main/Group2Iteration3.zip
+https://github.com/magedassaduwg/projectII/blob/main/Group2_Iteration3.zip
 
 ## Known Bugs - Iteration 3
 
