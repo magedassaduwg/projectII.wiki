@@ -5,7 +5,7 @@ Develop a feature-rich messenger application with RabbitMQ integration, allowing
 - move event invites for passed events to new dataGridView
 - create survey
 - add a minimum of two options for the survey
-- view/ edit the Survey and delete the survey
+- view/edit the survey and delete the survey
 - invite contacts to survey
 - view surveys invited to
 - vote on invited survey
@@ -43,8 +43,10 @@ We used an MSTest project to create unit tests.
 ## Executable File
 
 
-
 ## Known Bugs - Iteration 3
 
 
 ## Future Issues - Iteration 3
+- voice chat
+- group calls
+- posts on user profile
