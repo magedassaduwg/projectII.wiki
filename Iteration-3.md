@@ -1,5 +1,5 @@
 ## Goals
-Develop a feature-rich messenger application with RabbitMQ integration, allowing real-time communication, contact management, survey creation and management, and a visually appealing interface.
+Develop a feature-rich messenger application with RabbitMQ integration, allowing real-time communication, contact management, event organization, survey creation and management, and a visually appealing interface.
 
 ## Completed Items
 - move event invites for passed events to new dataGridView
