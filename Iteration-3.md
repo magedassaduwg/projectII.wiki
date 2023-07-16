@@ -3,7 +3,6 @@ Develop a feature-rich messenger application with RabbitMQ integration, allowing
 
 ## Completed Items
 - move event invites for passed events to new dataGridView
-- add a featured event to profile
 - create survey
 - add a minimum of two options for the survey
 - view/ edit the Survey and delete the survey
