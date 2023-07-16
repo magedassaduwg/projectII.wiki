@@ -17,6 +17,7 @@ Develop a feature-rich messenger application with RabbitMQ integration, allowing
 - Desktop notification
 - Receive message notification
 - Search message
+- Forward message
 - Add images to messages feature
 
 ## Test Report
