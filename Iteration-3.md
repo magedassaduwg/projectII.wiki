@@ -17,7 +17,6 @@ Develop a feature-rich messenger application with RabbitMQ integration, allowing
 - Save message TimeStamp in UTC
 - Desktop notification
 - Receive message notification
-- Forward message
 - Search message
 - Add images to messages feature
 
